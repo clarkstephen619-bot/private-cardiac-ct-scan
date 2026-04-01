@@ -1,6 +1,6 @@
 # Private Cardiac CT Scan
 
-# Private Cardiac CT Scan: What You Need to Know
+# Private Cardiac CT Scan What You Need to Know
 
 A private cardiac ct scan is a specialized imaging test used to examine the heart and its blood vessels in detail. It is performed in private healthcare facilities, often offering quicker appointments and shorter waiting times compared to public services. This scan uses advanced CT (computed tomography) technology to create detailed cross-sectional images of the heart, helping doctors identify potential issues such as blockages, calcifications, or structural abnormalities.
 
